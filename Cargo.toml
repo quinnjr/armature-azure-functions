@@ -1,8 +1,8 @@
 [package]
 name = "armature-azure-functions"
-version = "0.7.0"
+version = "0.8.0"
 edition = "2024"
-rust-version = "1.94.1"
+rust-version = "1.100"
 authors = ["Joseph Quinn <quinn.josephr@proton.me>"]
 license = "Apache-2.0"
 repository = "https://github.com/quinnjr/armature-azure-functions"
@@ -12,11 +12,6 @@ keywords = ["azure", "functions", "serverless", "armature", "faas"]
 categories = ["web-programming", "asynchronous"]
 
 [dependencies]
-# Armature core
-armature-core = { version = "0.12" }
-
-# Azure SDK (optional, for Azure service access)
-armature-azure = { version = "0.4", optional = true }
 
 # Async runtime
 tokio = { version = "1.53", features = ["macros", "rt-multi-thread", "net", "time"] }
@@ -54,5 +49,4 @@ tokio = { version = "1.53", features = ["rt-multi-thread", "macros", "sync", "ti
 
 [features]
 default = []
-azure-services = ["armature-azure"]
 
